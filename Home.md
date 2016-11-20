@@ -1,1 +1,1 @@
-Welcome to the TicTock wiki!
+Welcome to the Tic wiki!
